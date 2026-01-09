@@ -127,24 +127,6 @@ npm run preview
 
 ### Routing
 - **react-router-dom** (^6.30.1) - Client-side routing
-
-### Code Quality
-- **ESLint** (^9.32.0) - JavaScript linter
-- **@eslint/js** (^9.32.0) - ESLint JS config
-- **typescript-eslint** (^8.38.0) - TypeScript support for ESLint
-- **eslint-plugin-react-hooks** (^5.2.0) - React hooks linting
-- **eslint-plugin-react-refresh** (^0.4.20) - React refresh linting
-
-### Type Definitions
-- **@types/react** (^18.3.23) - React type definitions
-- **@types/react-dom** (^18.3.7) - React DOM type definitions
-- **@types/node** (^22.16.5) - Node.js type definitions
-- **globals** (^15.15.0) - Global variable types
-
-### Development Tools
-- **lovable-tagger** (^1.1.11) - Component tagging utility
-- **Bun** - Fast JavaScript runtime and package manager
-
 ## Project Structure
 
 ```
